@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Assignment Planner by MIKEL</title>
+
+    <link rel= "stylesheet"
+          href = "{{ url_for('static', filename = 'style.css') }}">
+</head>
+
+<body>
+
+<h1>MIKEL's Student Assignment Planner :)</h1>
+
+<nav>
+    <a href="/">Home</a>
+    <a href="/add">Add Assignment</a>
+    <a href="/results">Priority List</a>
+</nav>
+
+<hr>
+
+{% block content %}
+{% endblock %}
+
+</body>
+</html>

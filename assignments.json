@@ -1,0 +1,25 @@
+{
+    "assignments": [
+        {
+            "name": "lala",
+            "due_date": "2026-12-03",
+            "difficulty": 4,
+            "worth": 30.0,
+            "completed": true
+        },
+        {
+            "name": "happy",
+            "due_date": "2026-12-18",
+            "difficulty": 1,
+            "worth": 5.0,
+            "completed": false
+        },
+        {
+            "name": "x-mas!",
+            "due_date": "2026-12-25",
+            "difficulty": 3,
+            "worth": 20.0,
+            "completed": false
+        }
+    ]
+}

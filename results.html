@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>Priority Rankings</h2>
+
+<ul>
+
+{% for assignment in assignments %}
+
+<li>
+
+{{ assignment.name }}
+
+-
+
+Score:
+{{ calculate_priority(assignment) }}
+
+-
+
+Priority:
+{{ get_priority(calculate_priority(assignment)) }}
+
+</li>
+
+{% endfor %}
+
+</ul>
+
+{% endblock %}

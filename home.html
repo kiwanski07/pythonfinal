@@ -1,0 +1,81 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>Assignments</h2>
+
+<h3>
+Completed: {{ completed_count }} / {{ total_count }}
+</h3>
+
+<p>
+Progress: {{ progress }}%
+</p>
+
+<div style="width:300px;border:1px solid black;">
+    <div style="
+        width: {{ progress }}%;
+        background:green;
+        color:white;
+        text-align:center;">
+        {{ progress }}%
+    </div>
+</div>
+
+<br>
+
+{% if assignments %}
+
+<ul>
+
+{% for assignment in assignments %}
+
+<li>
+
+<strong>{{ assignment.name }}</strong><br>
+
+Due Date: {{ assignment.due_date }}<br>
+
+Difficulty: {{ assignment.difficulty }}<br>
+
+Worth: {{ assignment.worth }}%<br>
+
+{% if assignment.completed %}
+✅ Completed
+{% else %}
+⏳ Pending
+{% endif %}
+
+<br><br>
+
+{% if not assignment.completed %}
+<a href="/complete/{{ assignment.name }}">
+Mark Complete
+</a>
+{% endif %}
+
+|
+
+<a href="/delete/{{ assignment.name }}">
+Delete
+</a>
+
+</li>
+
+<br>
+
+{% endfor %}
+
+</ul>
+
+{% else %}
+
+<p>No assignments yet.</p>
+
+{% endif %}
+
+{% endblock %}
+
+
+
+
