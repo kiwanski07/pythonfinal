@@ -153,7 +153,7 @@ def results():
     return render_template(
         "results.html",
         assignments=assignments,
-        calculated_priority=calculate_priority,
+        calculate_priority=calculate_priority,
         get_priority=get_priority
     )
 
