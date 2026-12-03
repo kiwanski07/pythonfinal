@@ -155,7 +155,7 @@ def results():
         assignments=assignments,
         calculated_priority=calculate_priority,
         get_priority=get_priority
-)
+    )
 
 @app.route("/complete/<name>")
 def complete(name):

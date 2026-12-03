@@ -2,23 +2,23 @@
     "assignments": [
         {
             "name": "test 1",
-            "due_date": "2026-12-01",
-            "difficulty": 5,
-            "worth": 30.0,
+            "due_date": "2026-12-05",
+            "difficulty": 3,
+            "worth": 35.0,
             "completed": false
         },
         {
             "name": "test 2",
-            "due_date": "2026-12-05",
-            "difficulty": 4,
+            "due_date": "2026-11-16",
+            "difficulty": 3,
             "worth": 10.0,
             "completed": false
         },
         {
             "name": "test 3",
-            "due_date": "2026-12-03",
-            "difficulty": 2,
-            "worth": 5.0,
+            "due_date": "2026-12-05",
+            "difficulty": 3,
+            "worth": 50.0,
             "completed": false
         }
     ]
