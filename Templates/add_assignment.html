@@ -10,7 +10,11 @@
 <input type="text" name="name" required>
 
 <p>Due Date</p>
-<input type="date" name="due_date" required>
+<input type="date"
+       name = "due_date"
+       min = "2000-01-01"
+       max = "2999-12-31"
+       required>
 
 <p>Difficulty (1-5)</p>
 <input type="number"
