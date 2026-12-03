@@ -1,7 +1,7 @@
 from flask import Flask, render_template, request, redirect
 import json
 import random
-from datetime import datetime
+from datetime import datetime, date
 
 app = Flask(__name__)
 
@@ -31,12 +31,14 @@ def calculate_priority(assignment):
 
     score = 0
 
-    days = (
-        datetime.strptime(
-            assignment["due_date"],
-            "%Y-%m-%d"
-        ) - datetime.now()
-    ).days
+    due = datetime.strptime(
+        assignment["due_date"], "%Y-%m-%d"
+    ).date()
+
+    days = (due - date.today()).days
+
+    if days < 0 and not assignment.get("completed", False):
+        return 100 + abs(days)
 
     if days <= 3:
         score += 3
@@ -68,7 +70,10 @@ def calculate_priority(assignment):
 
 def get_priority(score):
 
-    if score >= 8:
+    if score >= 100:
+        return "OVERDUE"
+
+    elif score >= 8:
         return "HIGH"
 
     elif score >= 6:
