@@ -20,6 +20,13 @@
             "difficulty": 3,
             "worth": 50.0,
             "completed": false
+        },
+        {
+            "name": "test 5",
+            "due_date": "2999-06-22",
+            "difficulty": 2,
+            "worth": 30.0,
+            "completed": false
         }
     ]
 }
