@@ -142,17 +142,20 @@ def results():
     assignments = data["assignments"]
 
     assignments.sort(
-        key=calculate_priority,
-        reverse=True
+        key=lambda a: (
+            a.get("completed", False),
+            a["due_date"],
+            -a["worth"],
+            -a["difficulty"],
+        )
     )
 
     return render_template(
         "results.html",
         assignments=assignments,
-        calculate_priority=calculate_priority,
+        calculated_priority=calculate_priority,
         get_priority=get_priority
-    )
-
+)
 
 @app.route("/complete/<name>")
 def complete(name):

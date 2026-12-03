@@ -1,24 +1,24 @@
 {
     "assignments": [
         {
-            "name": "lala",
-            "due_date": "2026-12-03",
-            "difficulty": 4,
+            "name": "test 1",
+            "due_date": "2026-12-01",
+            "difficulty": 5,
             "worth": 30.0,
-            "completed": true
-        },
-        {
-            "name": "happy",
-            "due_date": "2026-12-18",
-            "difficulty": 1,
-            "worth": 5.0,
             "completed": false
         },
         {
-            "name": "x-mas!",
-            "due_date": "2026-12-25",
-            "difficulty": 3,
-            "worth": 20.0,
+            "name": "test 2",
+            "due_date": "2026-12-05",
+            "difficulty": 4,
+            "worth": 10.0,
+            "completed": false
+        },
+        {
+            "name": "test 3",
+            "due_date": "2026-12-03",
+            "difficulty": 2,
+            "worth": 5.0,
             "completed": false
         }
     ]
